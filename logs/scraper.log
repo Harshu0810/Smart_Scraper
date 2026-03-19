@@ -1,0 +1,174 @@
+2026-03-18 13:43:19,896 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-03-18 13:43:40,873 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-03-18 13:44:21,350 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-03-18 13:44:58,773 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-03-18 13:47:55,632 - modules.utils - ERROR - Ollama call failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate
+2026-03-18 13:53:28,712 - modules.utils - ERROR - Ollama call failed: 404 Client Error: Not Found for url: http://127.0.0.1:11434/api/generate
+2026-03-18 13:59:51,273 - modules.utils - ERROR - Ollama call failed: 404 Client Error: Not Found for url: http://127.0.0.1:11434/api/generate
+2026-03-18 14:06:12,023 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 14:07:00,251 - modules.utils - WARNING - Attempt 1 failed: Invalid URL 'amazon.in': No scheme supplied. Perhaps you meant https://amazon.in?
+2026-03-18 14:07:02,255 - modules.utils - WARNING - Attempt 2 failed: Invalid URL 'amazon.in': No scheme supplied. Perhaps you meant https://amazon.in?
+2026-03-18 14:07:04,418 - modules.utils - WARNING - Attempt 3 failed: Invalid URL 'amazon.in': No scheme supplied. Perhaps you meant https://amazon.in?
+2026-03-18 14:07:04,419 - modules.utils - ERROR - Scraping failed
+Traceback (most recent call last):
+  File "D:\ai-web-data-miner\orchestrator.py", line 50, in run
+    html = self.scraper.fetch(current_url)
+  File "D:\ai-web-data-miner\modules\utils.py", line 25, in wrapper
+    return func(*args, **kwargs)
+  File "D:\ai-web-data-miner\modules\utils.py", line 59, in wrapper
+    ret = func(*args, **kwargs)
+  File "D:\ai-web-data-miner\modules\scraper.py", line 40, in fetch
+    return self._fetch_requests(url)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\ai-web-data-miner\modules\scraper.py", line 63, in _fetch_requests
+    resp = requests.get(url, headers=headers, timeout=15)
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\sessions.py", line 575, in request
+    prep = self.prepare_request(req)
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\sessions.py", line 484, in prepare_request
+    p.prepare(
+    ~~~~~~~~~^
+        method=request.method.upper(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+        hooks=merge_hooks(request.hooks, self.hooks),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\models.py", line 367, in prepare
+    self.prepare_url(url, params)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\models.py", line 438, in prepare_url
+    raise MissingSchema(
+    ...<2 lines>...
+    )
+requests.exceptions.MissingSchema: Invalid URL 'amazon.in': No scheme supplied. Perhaps you meant https://amazon.in?
+2026-03-18 14:19:25,726 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 14:39:28,906 - asyncio - ERROR - Future exception was never retrieved
+future: <Future finished exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 689, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ai-web-data-miner\app.py", line 28, in <module>
+    submitted = st.form_submit_button("Start Mining")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ai-web-data-miner\orchestrator.py", line 39, in run
+    self.scraper = Scraper(use_playwright=use_js, headless=headless)
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ai-web-data-miner\modules\scraper.py", line 15, in __init__
+    self._start_playwright()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\ai-web-data-miner\modules\scraper.py", line 18, in _start_playwright
+    self.playwright = sync_playwright().start()
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_context_manager.py", line 84, in start
+    return self.__enter__()
+           ~~~~~~~~~~~~~~^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_context_manager.py", line 77, in __enter__
+    dispatcher_fiber.switch()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_context_manager.py", line 56, in greenlet_main
+    self._loop.run_until_complete(self._connection.run_as_sync())
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 303, in run_as_sync
+    await self.run()
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        stderr=stderr, **kwds)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 1798, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        protocol, popen_args, False, stdin, stdout, stderr,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        bufsize, **kwargs)
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 533, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-18 14:44:12,123 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 14:44:34,491 - modules.utils - ERROR - Scraping failed
+Traceback (most recent call last):
+  File "D:\ai-web-data-miner\orchestrator.py", line 82, in run
+    similar = self.memory.find_similar(container_sig)
+  File "D:\ai-web-data-miner\modules\pattern_memory.py", line 50, in find_similar
+    cursor = self.conn.cursor()
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 11604 and this is thread id 16040.
+2026-03-18 14:50:52,070 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 14:53:37,753 - modules.utils - ERROR - Scraping failed
+Traceback (most recent call last):
+  File "D:\ai-web-data-miner\orchestrator.py", line 82, in run
+    similar = self.memory.find_similar(container_sig)
+  File "D:\ai-web-data-miner\modules\pattern_memory.py", line 50, in find_similar
+    cursor = self.conn.cursor()
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 11604 and this is thread id 7072.
+2026-03-18 15:28:58,860 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 15:45:57,634 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 15:56:42,109 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 22:08:52,663 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 22:21:38,044 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 22:54:25,516 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 23:14:19,461 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 23:24:20,077 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 23:27:23,120 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 23:41:20,358 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-18 23:53:52,889 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 00:03:17,521 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 00:19:49,182 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 00:33:24,014 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 09:16:03,123 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-03-19 09:16:07,601 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-03-19 09:20:25,181 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 09:38:49,597 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 09:46:08,735 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 09:52:09,216 - modules.utils - ERROR - Scraping failed
+Traceback (most recent call last):
+  File "D:\ai-web-data-miner\orchestrator.py", line 89, in run
+    record = field_detector.extract_from_container(container)
+  File "D:\ai-web-data-miner\modules\field_detector.py", line 56, in extract_from_container
+    value = self._find_field(container, field)
+  File "D:\ai-web-data-miner\modules\field_detector.py", line 140, in _find_field
+    for elem in container.find_all(attrs={attr: re.compile(field_lower, re.I)}):
+                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__init__.py", line 289, in compile
+    return _compile(pattern, flags)
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__init__.py", line 350, in _compile
+    p = _compiler.compile(pattern, flags)
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\re\_compiler.py", line 762, in compile
+    p = _parser.parse(p, flags)
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\re\_parser.py", line 973, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       not nested and not items))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Harsh\AppData\Local\Python\pythoncore-3.14-64\Lib\re\_parser.py", line 568, in _parse
+    raise source.error("unterminated character set",
+                       source.tell() - here)
+re.PatternError: unterminated character set at position 21 (line 3, column 1)
+2026-03-19 10:03:34,807 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 10:23:08,143 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+2026-03-19 10:50:31,132 - modules.utils - ERROR - Ollama call failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))

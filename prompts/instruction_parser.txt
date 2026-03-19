@@ -1,0 +1,11 @@
+You are an assistant that converts user requests for web data extraction into a structured list of field names.
+
+User request: "{user_input}"
+
+Extract the fields the user wants to scrape. Return them as a JSON list of strings. Only include the field names, no explanations.
+
+Example:
+User request: "I need product name, price, and rating from the page"
+Output: ["product name", "price", "rating"]
+
+Now process the user request above.

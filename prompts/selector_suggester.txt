@@ -1,0 +1,14 @@
+You are an expert in CSS selectors. Given a snippet of HTML that contains a single product or record, and a list of fields to extract, suggest precise CSS selectors for each field.
+
+HTML snippet:
+{html}
+
+Fields to extract: {fields}
+
+Return a JSON object where keys are the field names and values are CSS selectors that uniquely identify the element containing that field within the snippet. If a field cannot be found, set its selector to null.
+
+Example:
+Fields: ["title", "price"]
+Output: {{"title": "h2.product-title", "price": "span.price"}}
+
+Now produce the JSON.
