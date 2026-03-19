@@ -50,6 +50,6 @@ The **AI Web Data Miner** is a modern, high-performance data extraction tool des
    streamlit run app.py
    ```
 
-## 🛡️ License
+<img width="1090" height="327" alt="image" src="https://github.com/user-attachments/assets/2eed4e9e-2dc6-4f17-b034-4bf32b8f5c1c" />
 
-MIT License. See [LICENSE](LICENSE) for more details.
+<img width="1087" height="329" alt="image" src="https://github.com/user-attachments/assets/bb8de976-4b95-4890-b921-0219d3ed5b48" />
